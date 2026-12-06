@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(function(l,a){var K='feschlab3d-langue',d=document,n=navigator,h=location.hostname,c=null;try{c=localStorage.getItem(K)}catch(e){}d.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('[data-langue]');if(t)try{localStorage.setItem(K,t.getAttribute('data-langue'))}catch(x){}},true);if(h!=='feschlab3d.com'&&h!=='localhost'&&h!=='127.0.0.1')return;var u=new URL(a,location.href);if(c!=='fr'&&c!=='en'){if(n.webdriver||/bot|crawl|spider|slurp|preview|headless|lighthouse/i.test(n.userAgent||''))return;try{var r=new URL(d.referrer);if(r.origin===u.origin&&r.pathname===u.pathname)return}catch(x){}c=String(n.languages&&n.languages[0]||n.language||'').toLowerCase().indexOf('fr')?'en':'fr'}if(c!==l)location.replace(u.pathname+location.search+location.hash)})('en','../../fr/sne/');</script>
+<title>SN1, SN2, E1, E2: which one wins, and why — 3D animation | FeschLab3D</title>
+<meta name="description" content="Substitution or elimination, in one step or two: the same alkyl halide can follow four paths. Which one wins depends on the substrate, the reagent…">
+<meta name="author" content="Jean-Philippe Monserrat">
+<link rel="canonical" href="https://feschlab3d.com/animations/en/sne/">
+<link rel="alternate" hreflang="en" href="https://feschlab3d.com/animations/en/sne/">
+<link rel="alternate" hreflang="fr" href="https://feschlab3d.com/animations/fr/sne/">
+<link rel="alternate" hreflang="x-default" href="https://feschlab3d.com/animations/fr/sne/">
+<link rel="license" href="https://creativecommons.org/licenses/by-nc-nd/4.0/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FeschLab3D">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="SN1, SN2, E1, E2: which one wins, and why — 3D animation | FeschLab3D">
+<meta property="og:description" content="Substitution or elimination, in one step or two: the same alkyl halide can follow four paths. Which one wins depends on the substrate, the reagent…">
+<meta property="og:url" content="https://feschlab3d.com/animations/en/sne/">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "LearningResource",
+ "name": "SN1, SN2, E1, E2: which one wins, and why",
+ "description": "Substitution or elimination, in one step or two: the same alkyl halide can follow four paths. Which one wins depends on the substrate, the reagent…",
+ "url": "https://feschlab3d.com/animations/en/sne/",
+ "inLanguage": "en",
+ "learningResourceType": "3D animation",
+ "isAccessibleForFree": true,
+ "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "author": {
+  "@type": "Person",
+  "name": "Jean-Philippe Monserrat"
+ },
+ "isPartOf": {
+  "@type": "WebSite",
+  "name": "FeschLab3D",
+  "url": "https://feschlab3d.com/"
+ },
+ "about": "Haloalkanes: substitution & elimination",
+ "keywords": "substitution elimination SN1 SN2 E1 E2 competition nucleophile base bulky base Zaitsev Hofmann protic aprotic polar solvent DMSO temperature entropy leaving group substitution élimination compétition base encombrée Zaïtsev solvant protique aprotique polaire température groupe partant",
+ "educationalLevel": [
+  "Post-bac"
+ ]
+}
+</script>
+<style>
+@font-face{font-family:'Atkinson Hyperlegible';font-style:normal;font-display:swap;font-weight:400;src:url(../../fonts/atkinson-hyperlegible-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Atkinson Hyperlegible';font-style:normal;font-display:swap;font-weight:400;src:url(../../fonts/atkinson-hyperlegible-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Atkinson Hyperlegible';font-style:normal;font-display:swap;font-weight:700;src:url(../../fonts/atkinson-hyperlegible-latin-ext-700-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Atkinson Hyperlegible';font-style:normal;font-display:swap;font-weight:700;src:url(../../fonts/atkinson-hyperlegible-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{color-scheme:light dark;--bg:#fbfaf7;--fg:#1d1d1f;--mute:#5d5d66;--line:#e2dfd8;--accent:#0b6e4f;--btn:#0b6e4f;--btnfg:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#141417;--fg:#ececf0;--mute:#a4a4ad;--line:#2c2c33;--accent:#5fd3a6;--btn:#5fd3a6;--btnfg:#0d0d10}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 'Atkinson Hyperlegible',system-ui,-apple-system,'Segoe UI',sans-serif}
+main,header,footer{max-width:46rem;margin:0 auto;padding:0 1rem}
+header{display:flex;flex-wrap:wrap;gap:.4rem 1rem;justify-content:space-between;align-items:baseline;padding-top:1rem;font-size:.95rem}
+a{color:var(--accent)}header a{text-decoration:none}.brand{font-weight:700;color:var(--fg)}
+nav.crumbs{color:var(--mute);font-size:.9rem;margin:1.2rem 0 .3rem}
+h1{font-size:1.75rem;line-height:1.25;margin:.2rem 0 .8rem}h2{font-size:1.25rem;margin:2rem 0 .6rem}h3{font-size:1.05rem;margin:1.4rem 0 .4rem}
+.meta{color:var(--mute);font-size:.92rem;margin:.2rem 0 1rem}
+.open{display:inline-block;background:var(--btn);color:var(--btnfg);padding:.7rem 1.2rem;border-radius:.6rem;font-weight:700;text-decoration:none;margin:.4rem 0 .6rem}
+ol.steps{padding-left:1.4rem}ol.steps li{margin:.5rem 0}ol.steps b{display:block}
+ul.list{padding-left:1.2rem}ul.list li{margin:.25rem 0}
+footer{color:var(--mute);font-size:.88rem;border-top:1px solid var(--line);margin-top:2.5rem;padding:1rem;margin-bottom:1rem}
+</style>
+</head>
+<body>
+<header><a class="brand" href="/en/">FeschLab3D</a><span><a href="../../en/">All the animations</a> · <a href="../../fr/sne/" hreflang="fr" lang="fr" data-langue="fr">Version française</a></span></header>
+<main>
+<nav class="crumbs">II · Reactivity › Haloalkanes: substitution &amp; elimination</nav>
+<h1>SN1, SN2, E1, E2: which one wins, and why</h1>
+<p class="meta">Level 3 · Tracks: Post-bac</p>
+<p>Substitution or elimination, in one step or two: the same alkyl halide can follow four paths. Which one wins depends on the substrate, the reagent (nucleophile or base, small or bulky), the solvent, the temperature and the leaving group. One factor per sub-tab, with the 3D that shows why.</p>
+<p><a class="open" href="../../?lang=en#sne">Open the 3D animation</a></p>
+<h2>Factor</h2>
+<h3>Reagent</h3>
+<ol class="steps">
+<li><b>One substrate, two targets</b>(S)-2-Bromobutane, a secondary bromide. Its C–Br carbon carries δ+ and the carbons next to it carry hydrogens (β hydrogens). A reagent with a lone pair can bond to that carbon, from the back (a nucleophile: substitution), or take a β hydrogen (a base: elimination). The reagent decides.</li>
+<li><b>1. A strong base: the ethanolate ion, E2</b>EtO⁻ (with Na⁺) is a strong base: ethanol, its conjugate acid, has a pKa of 15.9. On a secondary carbon the back face is half blocked, while a β hydrogen sits on the outside: the base takes it, the C=C forms and Br⁻ leaves, in one step. Measured: 82 % alkenes, 18 % ether (25 °C, 1 M EtO⁻ in ethanol).</li>
+<li><b>2. A good nucleophile, no base: the iodide ion, SN2</b>I⁻ (with Na⁺, in acetone) is no base at all, HI being a strong acid, but it is large and polarisable: a good nucleophile. It bonds to the carbon from the back while Br⁻ leaves: (S)-2-bromobutane gives (R)-2-iodobutane, with inversion. Na⁺ pairs with the bromide (NaBr hardly dissolves in acetone).</li>
+<li><b>The reagent decides</b>Same substrate, two reagents, two reactions: a strong base favours the elimination, a good nucleophile that is a weak base favours the substitution. On a secondary carbon both are possible; the grid sums up the cases.</li>
+</ol>
+<h3>Bulky base</h3>
+<ol class="steps">
+<li><b>Two kinds of β hydrogens</b>2-Bromo-2-methylbutane is tertiary: no SN2, an E2 with a strong base. Its β hydrogens are of two kinds: two on the CH₂, tucked in between the methyl groups, and six on the two CH₃, on the outside. Taking one or the other gives two different alkenes.</li>
+<li><b>1. A small base: the more substituted alkene</b>The ethanolate ion is small: it reaches a hydrogen of the CH₂, anti to the bromine, and the more substituted alkene forms, 2-methylbut-2-ene, the more stable one (Zaitsev). Measured with KOEt: 70 % 2-methylbut-2-ene, 30 % 2-methylbut-1-ene.</li>
+<li><b>2. A bulky base: the less substituted alkene</b>The tert-butanolate ion carries three methyls next to its oxygen. Near the CH₂ it is crowded by the groups around (they glow); the hydrogens of the CH₃ groups, on the outside and three times as many, are easier to reach. The less substituted alkene, 2-methylbut-1-ene, becomes the major product: 72 % with KOtBu.</li>
+<li><b>The size of the base decides</b>A small strong base gives the more substituted alkene (Zaitsev); a bulky base takes the most accessible hydrogen and gives the less substituted alkene (Hofmann). A bulky base is also a poor nucleophile: it eliminates rather than substitutes.</li>
+</ol>
+<h3>Solvent</h3>
+<ol class="steps">
+<li><b>1. In water, the anion is caged</b>The azide ion N₃⁻ in water: each end is held by hydrogen bonds from water molecules (dotted), and Na⁺ by the oxygens of others. To attack a carbon the anion must first break out of its cage: in protic solvents (water, alcohols), the SN2 is slow.</li>
+<li><b>2. In DMSO, the anion is naked: a fast SN2</b>DMSO has no O–H: it surrounds Na⁺ with its oxygens but leaves the anion free. The naked azide ion attacks 1-bromobutane from the back and Br⁻ leaves, to pair with Na⁺. Relative rates: 1 in methanol, 7 in water, 1300 in DMSO, 2800 in DMF, 5000 in acetonitrile. Polar aprotic solvents favour the SN2.</li>
+<li><b>3. SN1 and E1 need a protic solvent</b>2-Chloro-2-methylpropane ionises: water molecules hold the leaving Cl⁻ by hydrogen bonds and turn an oxygen towards the carbocation and its empty orbital. The ions are stabilised as they form: this slow step goes 100 000 times faster in water than in ethanol. Protic solvents favour SN1 and E1.</li>
+</ol>
+<h3>Temperature</h3>
+<ol class="steps">
+<li><b>One encounter, two outcomes</b>The same encounter twice: (S)-2-bromobutane and the ethanolate ion in ethanol. On the left the ion attacks the carbon (SN2: an ether); on the right it takes a β hydrogen (E2: but-2-ene). Both happen in the same flask; the temperature sets their proportions.</li>
+<li><b>1. Two particles give two, or three</b>SN2: EtO⁻ + RBr → ROEt + Br⁻, two particles give two. E2: EtO⁻ + RBr → alkene + EtOH + Br⁻, two particles give three: more disorder (entropy). Its transition state, already on the way to three particles, is more disordered too; but it breaks one more bond, a C–H.</li>
+<li><b>2. Heat favours the elimination</b>Measured: 82 % alkene at 25 °C, 91.4 % at 80 °C: the gap between the two barriers grows from 3.8 to 6.9 kJ/mol. From these two points (an order of magnitude): the E2 barrier is about 13 kJ/mol higher in enthalpy but its activation entropy is about 60 J/(mol·K) larger. In ΔG‡ = ΔH‡ − TΔS‡ the −TΔS‡ term grows with T: heating pushes towards E2 (and E1).</li>
+</ol>
+<h3>Leaving group</h3>
+<ol class="steps">
+<li><b>1. From F to I</b>The leaving group goes away with the pair of the C–X bond: the better it carries a negative charge, the better it leaves. Cl⁻, Br⁻ and I⁻ are the bases of strong acids, very weak bases; F⁻ is the base of a weak acid (HF, pKa 3.2). Relative SN2 rates: F 1, Cl 200, Br 10 000, I 30 000.</li>
+<li><b>2. An OH must be protonated to leave</b>HO⁻ is a strong base: an alcohol does not lose it. In acid, H₃O⁺ (here with HSO₄⁻) gives a proton to the OH, which becomes –OH₂⁺: the leaving group is now a water molecule, a very weak base. 2-Methylpropan-2-ol loses it and a carbocation forms, which then does SN1 or E1.</li>
+<li><b>The leaving group, in short</b>A good leaving group is a weak base: I⁻ &gt; Br⁻ &gt; Cl⁻ ≫ F⁻. HO⁻, RO⁻ and H₂N⁻ do not leave; an OH leaves as water once protonated (dehydration of alcohols, the E1 tabs).</li>
+</ol>
+<h2>In short</h2>
+<p>Strong base → elimination (E2); good nucleophile that is a weak base → SN2; bulky base → E2 and the less substituted alkene; protic solvent → SN1 / E1, polar aprotic solvent → SN2; heat → more elimination; a good leaving group is a weak base (I⁻ &gt; Br⁻ &gt; Cl⁻ ≫ F⁻; OH only once protonated).</p>
+<h2>In the same chapter: Haloalkanes: substitution &amp; elimination</h2>
+<ul class="list">
+<li><a href="../sn2g/">Sₙ2: bimolecular nucleophilic substitution</a></li>
+<li><a href="../sn2/">Nucleophilic substitution — Sₙ2 reaction</a></li>
+<li><a href="../sn1g/">Sₙ1: unimolecular nucleophilic substitution</a></li>
+<li><a href="../sn1/">Nucleophilic substitution — Sₙ1 reaction</a></li>
+<li><a href="../e2g/">E2: bimolecular elimination</a></li>
+<li><a href="../e2r/">E2 on a cyclohexane ring: the anti-periplanar requirement</a></li>
+<li><a href="../e2tbu/">E2 on 1-bromo-4-tert-butylcyclohexane: a ring locked by the tert-butyl group</a></li>
+<li><a href="../e1g/">E1: unimolecular elimination</a></li>
+<li><a href="../e1s/">E1 with a chiral substrate: which alkene?</a></li>
+<li><a href="../e1ol/">Dehydration of butan-2-ol (E1): which alkene is the major product?</a></li>
+<li><a href="../hinder/">Steric hindrance: SN2, E2, SN1 or nothing</a></li>
+</ul>
+</main>
+<footer>© 2026 Jean-Philippe Monserrat · animations under the CC BY-NC-ND 4.0 licence · <a href="/mentions-legales/">Legal notice</a></footer>
+</body>
+</html>

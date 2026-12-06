@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(function(l,a){var K='feschlab3d-langue',d=document,n=navigator,h=location.hostname,c=null;try{c=localStorage.getItem(K)}catch(e){}d.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('[data-langue]');if(t)try{localStorage.setItem(K,t.getAttribute('data-langue'))}catch(x){}},true);if(h!=='feschlab3d.com'&&h!=='localhost'&&h!=='127.0.0.1')return;var u=new URL(a,location.href);if(c!=='fr'&&c!=='en'){if(n.webdriver||/bot|crawl|spider|slurp|preview|headless|lighthouse/i.test(n.userAgent||''))return;try{var r=new URL(d.referrer);if(r.origin===u.origin&&r.pathname===u.pathname)return}catch(x){}c=String(n.languages&&n.languages[0]||n.language||'').toLowerCase().indexOf('fr')?'en':'fr'}if(c!==l)location.replace(u.pathname+location.search+location.hash)})('en','../../fr/msread/');</script>
+<title>Mass spectrometry: reading a spectrum — 3D animation | FeschLab3D</title>
+<meta name="description" content="A mass spectrum is read like a puzzle: the molecular ion gives the molar mass, the fragments and the gaps between them the pieces of the molecule, the…">
+<meta name="author" content="Jean-Philippe Monserrat">
+<link rel="canonical" href="https://feschlab3d.com/animations/en/msread/">
+<link rel="alternate" hreflang="en" href="https://feschlab3d.com/animations/en/msread/">
+<link rel="alternate" hreflang="fr" href="https://feschlab3d.com/animations/fr/msread/">
+<link rel="alternate" hreflang="x-default" href="https://feschlab3d.com/animations/fr/msread/">
+<link rel="license" href="https://creativecommons.org/licenses/by-nc-nd/4.0/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FeschLab3D">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Mass spectrometry: reading a spectrum — 3D animation | FeschLab3D">
+<meta property="og:description" content="A mass spectrum is read like a puzzle: the molecular ion gives the molar mass, the fragments and the gaps between them the pieces of the molecule, the…">
+<meta property="og:url" content="https://feschlab3d.com/animations/en/msread/">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "LearningResource",
+ "name": "Mass spectrometry: reading a spectrum",
+ "description": "A mass spectrum is read like a puzzle: the molecular ion gives the molar mass, the fragments and the gaps between them the pieces of the molecule, the…",
+ "url": "https://feschlab3d.com/animations/en/msread/",
+ "inLanguage": "en",
+ "learningResourceType": "3D animation",
+ "isAccessibleForFree": true,
+ "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "author": {
+  "@type": "Person",
+  "name": "Jean-Philippe Monserrat"
+ },
+ "isPartOf": {
+  "@type": "WebSite",
+  "name": "FeschLab3D",
+  "url": "https://feschlab3d.com/"
+ },
+ "about": "Spectroscopy & mass spectrometry",
+ "keywords": "reading a mass spectrum molecular ion base peak fragment fragmentation alpha cleavage acylium McLafferty rearrangement gamma hydrogen enol isotope pattern M+1 M+2 chlorine bromine 3:1 1:1 nitrogen rule high resolution exact mass resolving power formula lecture d’un spectre de masse ion moléculaire pic de base fragment coupure alpha réarrangement de McLafferty hydrogène gamma énol massif isotopique chlore brome règle de l’azote haute résolution masse exacte pouvoir de résolution formule brute"
+}
+</script>
+<style>
+@font-face{font-family:'Atkinson Hyperlegible';font-style:normal;font-display:swap;font-weight:400;src:url(../../fonts/atkinson-hyperlegible-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Atkinson Hyperlegible';font-style:normal;font-display:swap;font-weight:400;src:url(../../fonts/atkinson-hyperlegible-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Atkinson Hyperlegible';font-style:normal;font-display:swap;font-weight:700;src:url(../../fonts/atkinson-hyperlegible-latin-ext-700-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Atkinson Hyperlegible';font-style:normal;font-display:swap;font-weight:700;src:url(../../fonts/atkinson-hyperlegible-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{color-scheme:light dark;--bg:#fbfaf7;--fg:#1d1d1f;--mute:#5d5d66;--line:#e2dfd8;--accent:#0b6e4f;--btn:#0b6e4f;--btnfg:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#141417;--fg:#ececf0;--mute:#a4a4ad;--line:#2c2c33;--accent:#5fd3a6;--btn:#5fd3a6;--btnfg:#0d0d10}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 'Atkinson Hyperlegible',system-ui,-apple-system,'Segoe UI',sans-serif}
+main,header,footer{max-width:46rem;margin:0 auto;padding:0 1rem}
+header{display:flex;flex-wrap:wrap;gap:.4rem 1rem;justify-content:space-between;align-items:baseline;padding-top:1rem;font-size:.95rem}
+a{color:var(--accent)}header a{text-decoration:none}.brand{font-weight:700;color:var(--fg)}
+nav.crumbs{color:var(--mute);font-size:.9rem;margin:1.2rem 0 .3rem}
+h1{font-size:1.75rem;line-height:1.25;margin:.2rem 0 .8rem}h2{font-size:1.25rem;margin:2rem 0 .6rem}h3{font-size:1.05rem;margin:1.4rem 0 .4rem}
+.meta{color:var(--mute);font-size:.92rem;margin:.2rem 0 1rem}
+.open{display:inline-block;background:var(--btn);color:var(--btnfg);padding:.7rem 1.2rem;border-radius:.6rem;font-weight:700;text-decoration:none;margin:.4rem 0 .6rem}
+ol.steps{padding-left:1.4rem}ol.steps li{margin:.5rem 0}ol.steps b{display:block}
+ul.list{padding-left:1.2rem}ul.list li{margin:.25rem 0}
+footer{color:var(--mute);font-size:.88rem;border-top:1px solid var(--line);margin-top:2.5rem;padding:1rem;margin-bottom:1rem}
+</style>
+</head>
+<body>
+<header><a class="brand" href="/en/">FeschLab3D</a><span><a href="../../en/">All the animations</a> · <a href="../../fr/msread/" hreflang="fr" lang="fr" data-langue="fr">Version française</a></span></header>
+<main>
+<nav class="crumbs">I · Structure and representation › Spectroscopy &amp; mass spectrometry</nav>
+<h1>Mass spectrometry: reading a spectrum</h1>
+<p class="meta">Level 2</p>
+<p>A mass spectrum is read like a puzzle: the molecular ion gives the molar mass, the fragments and the gaps between them the pieces of the molecule, the isotope peaks the elements it holds, the exact mass its formula. Four sub-tabs, with real spectra.</p>
+<p><a class="open" href="../../?lang=en#msread">Open the 3D animation</a></p>
+<h2>Reading</h2>
+<h3>Molecular ion and fragments</h3>
+<ol class="steps">
+<li><b>The molecular ion gives the molar mass</b>A spectrum is read from the right. The molecular ion M⁺• is the whole molecule minus one electron: with z = 1, its m/z is the molar mass. For 2-hexanone, CH₃CO(CH₂)₃CH₃, M⁺• comes at m/z 100: M = 100 g/mol. It can be weak, or even missing when it breaks too easily (alcohols, branched alkanes); chemical ionisation or electrospray then give the mass.</li>
+<li><b>The fragments: the bonds next to the C=O break</b>The charge and the unpaired electron sit on the oxygen. The bond next to the carbonyl breaks (α-cleavage) and the charge stays on the acylium ion R–C≡O⁺, stabilised by its triple bond. Loss of C₄H₉•: CH₃CO⁺, m/z 43; loss of CH₃•: C₄H₉CO⁺, m/z 85, which can in turn lose CO: C₄H₉⁺, m/z 57 (fish-hook arrows: one electron each; the full arrow: the pair of the C–C bond goes to CO). The radicals and CO are neutral.</li>
+<li><b>Only the ions are counted</b>The neutral pieces are not accelerated: they are never detected. The ions are sorted by m/z and counted: each peak is a population of identical ions, its height their number. The tallest, the base peak, is set to 100 %: CH₃CO⁺ at m/z 43. The largest radical leaves most easily: 43 is about twenty times taller than 85.</li>
+<li><b>Reading backwards: the losses</b>The gaps name what was lost: 100 − 85 = 15 (CH₃), 100 − 43 = 57 (C₄H₉), 85 − 57 = 28 (CO). A base peak at 43 with a peak at M − 15 points to a methyl ketone, CH₃CO–R. The peak at 58 (50 %) is none of these cleavages: in a molecule without nitrogen, a fragment of even mass means a rearrangement (the McLafferty sub-tab).</li>
+</ol>
+<h3>McLafferty rearrangement</h3>
+<ol class="steps">
+<li><b>An even fragment: m/z 58</b>Without nitrogen, an ion made by breaking one bond has an odd m/z (43, 57, 85): all its electrons are paired. The molecular ion, a radical cation, has an even m/z (100). So the ion at 58 is a radical cation too: the molecular ion has lost a whole neutral molecule, of mass 42, by a rearrangement. The carbons are counted from the C=O: α, β, γ.</li>
+<li><b>A six-membered ring: the γ-H comes to the oxygen</b>Turning about its single bonds, the chain brings a hydrogen of the γ carbon close to the oxygen: six atoms in a ring, O=C–Cα–Cβ–Cγ–H. The oxygen, which lost an electron, takes this hydrogen with one electron of the C–H bond (a 1,5 hydrogen shift, three fish-hook arrows). The unpaired electron is now on Cγ; the charge stays on the C=O⁺–H group.</li>
+<li><b>β-cleavage: the enol ion and propene</b>The Cα–Cβ bond breaks: one of its electrons pairs with the one on Cγ to make the C=C of propene (neutral, 42, lost); the other stays on Cα (three fish-hook arrows). The ion •CH₂–C(CH₃)=O⁺H is the radical cation of the enol of acetone, CH₂=C(OH)CH₃⁺•: m/z 58 = 100 − 42.</li>
+<li><b>Reading it: what is on the carbonyl</b>The rearrangement needs a C=O (or C=N, C=C) and a hydrogen on the γ carbon. The m/z of its ion tells what is on the carbonyl: 44 for an aldehyde, 58 for a methyl ketone, 60 for an acid, 74 for a methyl ester. Here 58: a methyl ketone, with a chain of at least three carbons on the other side.</li>
+</ol>
+<h3>Isotopes: M+1, M+2</h3>
+<ol class="steps">
+<li><b>Elements are mixtures of isotopes</b>Chlorine is 75.8 % ³⁵Cl and 24.2 % ³⁷Cl, bromine 50.7 % ⁷⁹Br and 49.3 % ⁸¹Br. In a sample of chloroethane, C₂H₅Cl, three molecules in four carry ³⁵Cl (M = 64) and one ³⁷Cl (66). The spectrometer weighs each molecule: the molecular ion gives two peaks, two units apart.</li>
+<li><b>Chloroethane: three to one</b>Each ion counted piles up on its m/z: three on 64, one on 66. The real spectrum gives 100 : 32 (thin bars behind). An M+2 peak about a third of M is the mark of one chlorine atom; two chlorines give M, M+2 and M+4 in the ratio 100 : 64 : 10.</li>
+<li><b>Bromoethane: one to one</b>Two ions with ⁷⁹Br, two with ⁸¹Br: two peaks of the same height, at 108 and 110 (real spectrum: 100 % and 98 %). An M+2 peak as tall as M means one bromine atom; two bromines give 1 : 2 : 1.</li>
+<li><b>M+1 counts the carbons; the nitrogen rule</b>Carbon is 1.1 % ¹³C: each carbon adds about 1.1 % to the M+1 peak. A molecule with 6 carbons, like 2-hexanone, has M+1 ≈ 6.6 % of M: this counts the carbons of an unknown. Sulfur gives a small M+2 (about 4.5 % per S). Nitrogen rule: an odd molar mass means an odd number of nitrogen atoms (ethylamine, C₂H₅NH₂: M = 45).</li>
+</ol>
+<h3>High resolution</h3>
+<ol class="steps">
+<li><b>Three molecules of mass 28</b>CO, N₂ and C₂H₄ all have the nominal mass 28 (C 12, H 1, N 14, O 16). But atoms do not weigh whole numbers, except ¹²C, which defines the unit u: ¹H 1.00783, ¹⁴N 14.00307, ¹⁶O 15.99491. So CO weighs 27.9949 u, N₂ 28.0061 u, C₂H₄ 28.0313 u.</li>
+<li><b>Unit resolution: a single peak</b>Ionised, the three molecules reach an analyser with unit resolution, which tells m/z 28 from 29 but no better (most quadrupoles and ion traps): they land in the same peak. A peak at m/z 28 could be CO, N₂ or C₂H₄.</li>
+<li><b>High resolution: three peaks</b>Spread out a hundred times more, the scale separates them. To tell CO from N₂, the resolving power R = m/Δm must reach 28/0.0112 = 2 500; a reflectron time of flight, an Orbitrap or an FT-ICR reach 10 000 to 1 000 000. The ions weigh one electron (0.00055 u) less than the molecules: m/z 27.9944, 28.0056, 28.0308.</li>
+<li><b>The exact mass gives the formula</b>For a small molecule, the exact mass measured to a few ppm leaves a single formula. Nominal mass 100: C₆H₁₂O 100.0888 (2-hexanone), C₅H₈O₂ 100.0524, C₅H₁₂N₂ 100.1000, C₇H₁₆ 100.1252. With the isotope pattern, it is the first step in identifying an unknown compound.</li>
+</ol>
+<h2>In short</h2>
+<p>M⁺• → M; base peak → the most stable fragment; gaps → the neutral pieces lost; a fragment of even mass (no N) → a rearrangement (McLafferty); M+2 → Cl (3 : 1), Br (1 : 1); M+1 → the number of carbons; odd M → an odd number of N; exact mass → the formula. Spectra: MassBank (Horai et al., J. Mass Spectrom. 2010, 45, 703), record MSBNK-Fac_Eng_Univ_Tokyo-JP006448 (CC BY-NC-SA); MSBNK-Empa_Air_Pollution-EAP__CHLOROETHANE and EAP__BROMOETHANE (Empa, CC BY).</p>
+<h2>In the same chapter: Spectroscopy &amp; mass spectrometry</h2>
+<ul class="list">
+<li><a href="../ir/">Infrared spectroscopy: bonds that vibrate</a></li>
+<li><a href="../nmrh/">¹H NMR spectroscopy: the protons of a molecule</a></li>
+<li><a href="../nmrc/">¹³C NMR spectroscopy: the carbon skeleton</a></li>
+<li><a href="../msvac/">Mass spectrometry: ionising a gas, by an electron or by a reagent gas</a></li>
+<li><a href="../msapi/">Mass spectrometry: making ions at atmospheric pressure</a></li>
+<li><a href="../msdes/">Mass spectrometry: ions torn from a solid or a liquid</a></li>
+<li><a href="../msan/">Mass spectrometry: sorting the ions by m/z</a></li>
+</ul>
+</main>
+<footer>© 2026 Jean-Philippe Monserrat · animations under the CC BY-NC-ND 4.0 licence · <a href="/mentions-legales/">Legal notice</a></footer>
+</body>
+</html>
