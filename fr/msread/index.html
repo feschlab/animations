@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(function(l,a){var K='feschlab3d-langue',d=document,n=navigator,h=location.hostname,c=null;try{c=localStorage.getItem(K)}catch(e){}d.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('[data-langue]');if(t)try{localStorage.setItem(K,t.getAttribute('data-langue'))}catch(x){}},true);if(h!=='feschlab3d.com'&&h!=='localhost'&&h!=='127.0.0.1')return;var u=new URL(a,location.href);if(c!=='fr'&&c!=='en'){if(n.webdriver||/bot|crawl|spider|slurp|preview|headless|lighthouse/i.test(n.userAgent||''))return;try{var r=new URL(d.referrer);if(r.origin===u.origin&&r.pathname===u.pathname)return}catch(x){}c=String(n.languages&&n.languages[0]||n.language||'').toLowerCase().indexOf('fr')?'en':'fr'}if(c!==l)location.replace(u.pathname+location.search+location.hash)})('fr','../../en/msread/');</script>
+<title>Spectrométrie de masse : lire un spectre — animation 3D | FeschLab3D</title>
+<meta name="description" content="Un spectre de masse se lit comme un puzzle : l’ion moléculaire donne la masse molaire, les fragments et les écarts entre eux les morceaux de la molécule, les…">
+<meta name="author" content="Jean-Philippe Monserrat">
+<link rel="canonical" href="https://feschlab3d.com/animations/fr/msread/">
+<link rel="alternate" hreflang="fr" href="https://feschlab3d.com/animations/fr/msread/">
+<link rel="alternate" hreflang="en" href="https://feschlab3d.com/animations/en/msread/">
+<link rel="alternate" hreflang="x-default" href="https://feschlab3d.com/animations/fr/msread/">
+<link rel="license" href="https://creativecommons.org/licenses/by-nc-nd/4.0/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FeschLab3D">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Spectrométrie de masse : lire un spectre — animation 3D | FeschLab3D">
+<meta property="og:description" content="Un spectre de masse se lit comme un puzzle : l’ion moléculaire donne la masse molaire, les fragments et les écarts entre eux les morceaux de la molécule, les…">
+<meta property="og:url" content="https://feschlab3d.com/animations/fr/msread/">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "LearningResource",
+ "name": "Spectrométrie de masse : lire un spectre",
+ "description": "Un spectre de masse se lit comme un puzzle : l’ion moléculaire donne la masse molaire, les fragments et les écarts entre eux les morceaux de la molécule, les…",
+ "url": "https://feschlab3d.com/animations/fr/msread/",
+ "inLanguage": "fr",
+ "learningResourceType": "Animation 3D",
+ "isAccessibleForFree": true,
+ "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "author": {
+  "@type": "Person",
+  "name": "Jean-Philippe Monserrat"
+ },
+ "isPartOf": {
+  "@type": "WebSite",
+  "name": "FeschLab3D",
+  "url": "https://feschlab3d.com/"
+ },
+ "about": "Spectroscopie & spectrométrie de masse",
+ "keywords": "reading a mass spectrum molecular ion base peak fragment fragmentation alpha cleavage acylium McLafferty rearrangement gamma hydrogen enol isotope pattern M+1 M+2 chlorine bromine 3:1 1:1 nitrogen rule high resolution exact mass resolving power formula lecture d’un spectre de masse ion moléculaire pic de base fragment coupure alpha réarrangement de McLafferty hydrogène gamma énol massif isotopique chlore brome règle de l’azote haute résolution masse exacte pouvoir de résolution formule brute"
+}
+</script>
+<style>
+@font-face{font-family:'Atkinson Hyperlegible';font-style:normal;font-display:swap;font-weight:400;src:url(../../fonts/atkinson-hyperlegible-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Atkinson Hyperlegible';font-style:normal;font-display:swap;font-weight:400;src:url(../../fonts/atkinson-hyperlegible-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Atkinson Hyperlegible';font-style:normal;font-display:swap;font-weight:700;src:url(../../fonts/atkinson-hyperlegible-latin-ext-700-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Atkinson Hyperlegible';font-style:normal;font-display:swap;font-weight:700;src:url(../../fonts/atkinson-hyperlegible-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{color-scheme:light dark;--bg:#fbfaf7;--fg:#1d1d1f;--mute:#5d5d66;--line:#e2dfd8;--accent:#0b6e4f;--btn:#0b6e4f;--btnfg:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#141417;--fg:#ececf0;--mute:#a4a4ad;--line:#2c2c33;--accent:#5fd3a6;--btn:#5fd3a6;--btnfg:#0d0d10}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 'Atkinson Hyperlegible',system-ui,-apple-system,'Segoe UI',sans-serif}
+main,header,footer{max-width:46rem;margin:0 auto;padding:0 1rem}
+header{display:flex;flex-wrap:wrap;gap:.4rem 1rem;justify-content:space-between;align-items:baseline;padding-top:1rem;font-size:.95rem}
+a{color:var(--accent)}header a{text-decoration:none}.brand{font-weight:700;color:var(--fg)}
+nav.crumbs{color:var(--mute);font-size:.9rem;margin:1.2rem 0 .3rem}
+h1{font-size:1.75rem;line-height:1.25;margin:.2rem 0 .8rem}h2{font-size:1.25rem;margin:2rem 0 .6rem}h3{font-size:1.05rem;margin:1.4rem 0 .4rem}
+.meta{color:var(--mute);font-size:.92rem;margin:.2rem 0 1rem}
+.open{display:inline-block;background:var(--btn);color:var(--btnfg);padding:.7rem 1.2rem;border-radius:.6rem;font-weight:700;text-decoration:none;margin:.4rem 0 .6rem}
+ol.steps{padding-left:1.4rem}ol.steps li{margin:.5rem 0}ol.steps b{display:block}
+ul.list{padding-left:1.2rem}ul.list li{margin:.25rem 0}
+footer{color:var(--mute);font-size:.88rem;border-top:1px solid var(--line);margin-top:2.5rem;padding:1rem;margin-bottom:1rem}
+</style>
+</head>
+<body>
+<header><a class="brand" href="/">FeschLab3D</a><span><a href="../../fr/">Toutes les animations</a> · <a href="../../en/msread/" hreflang="en" lang="en" data-langue="en">English version</a></span></header>
+<main>
+<nav class="crumbs">I · Structure et représentation › Spectroscopie &amp; spectrométrie de masse</nav>
+<h1>Spectrométrie de masse : lire un spectre</h1>
+<p class="meta">Niveau 2</p>
+<p>Un spectre de masse se lit comme un puzzle : l’ion moléculaire donne la masse molaire, les fragments et les écarts entre eux les morceaux de la molécule, les pics isotopiques les éléments qu’elle contient, la masse exacte sa formule. Quatre sous-onglets, avec de vrais spectres.</p>
+<p><a class="open" href="../../?lang=fr#msread">Ouvrir l’animation 3D</a></p>
+<h2>Lecture</h2>
+<h3>Ion moléculaire et fragments</h3>
+<ol class="steps">
+<li><b>L’ion moléculaire donne la masse molaire</b>Un spectre se lit par la droite. L’ion moléculaire M⁺• est la molécule entière moins un électron : avec z = 1, son m/z est la masse molaire. Pour l’hexan-2-one, CH₃CO(CH₂)₃CH₃, M⁺• sort à m/z 100 : M = 100 g/mol. Il peut être faible, voire absent quand il se casse trop facilement (alcools, alcanes ramifiés) ; l’ionisation chimique ou l’électrospray donnent alors la masse.</li>
+<li><b>Les fragments : les liaisons voisines du C=O se rompent</b>La charge et l’électron célibataire sont sur l’oxygène. La liaison voisine du carbonyle se rompt (coupure α) et la charge reste sur l’ion acylium R–C≡O⁺, stabilisé par sa triple liaison. Perte de C₄H₉• : CH₃CO⁺, m/z 43 ; perte de CH₃• : C₄H₉CO⁺, m/z 85, qui peut à son tour perdre CO : C₄H₉⁺, m/z 57 (flèches hameçons : un électron chacune ; la flèche pleine : le doublet de la liaison C–C part avec CO). Les radicaux et CO sont neutres.</li>
+<li><b>Seuls les ions sont comptés</b>Les morceaux neutres ne sont pas accélérés : ils ne sont jamais détectés. Les ions sont triés selon m/z et comptés : chaque pic est une population d’ions identiques, sa hauteur leur nombre. Le plus haut, le pic de base, est pris à 100 % : CH₃CO⁺ à m/z 43. Le plus gros radical part le plus facilement : 43 est environ vingt fois plus haut que 85.</li>
+<li><b>Lire à l’envers : les pertes</b>Les écarts nomment ce qui est parti : 100 − 85 = 15 (CH₃), 100 − 43 = 57 (C₄H₉), 85 − 57 = 28 (CO). Un pic de base à 43 avec un pic à M − 15 désigne une méthylcétone, CH₃CO–R. Le pic à 58 (50 %) n’est aucune de ces coupures : sans azote, un fragment de masse paire signale un réarrangement (le sous-onglet McLafferty).</li>
+</ol>
+<h3>Réarrangement de McLafferty</h3>
+<ol class="steps">
+<li><b>Un fragment pair : m/z 58</b>Sans azote, un ion formé par la rupture d’une liaison a un m/z impair (43, 57, 85) : tous ses électrons sont appariés. L’ion moléculaire, un cation radical, a un m/z pair (100). L’ion à 58 est donc lui aussi un cation radical : l’ion moléculaire a perdu une molécule neutre entière, de masse 42, par un réarrangement. Les carbones se comptent à partir du C=O : α, β, γ.</li>
+<li><b>Un cycle à six atomes : l’H en γ vient sur l’oxygène</b>En tournant autour de ses liaisons simples, la chaîne amène un hydrogène du carbone γ près de l’oxygène : six atomes en cycle, O=C–Cα–Cβ–Cγ–H. L’oxygène, qui a perdu un électron, prend cet hydrogène avec un électron de la liaison C–H (transfert d’hydrogène 1,5, trois flèches hameçons). L’électron célibataire est maintenant sur Cγ ; la charge reste sur le groupe C=O⁺–H.</li>
+<li><b>Coupure β : l’ion énol et le propène</b>La liaison Cα–Cβ se rompt : un de ses électrons s’apparie avec celui de Cγ pour former la liaison C=C du propène (neutre, 42, perdu) ; l’autre reste sur Cα (trois flèches hameçons). L’ion •CH₂–C(CH₃)=O⁺H est le cation radical de l’énol de l’acétone, CH₂=C(OH)CH₃⁺• : m/z 58 = 100 − 42.</li>
+<li><b>Ce qu’il dit : ce que porte le carbonyle</b>Le réarrangement demande un C=O (ou C=N, C=C) et un hydrogène sur le carbone γ. Le m/z de son ion dit ce que porte le carbonyle : 44 pour un aldéhyde, 58 pour une méthylcétone, 60 pour un acide, 74 pour un ester méthylique. Ici 58 : une méthylcétone, avec de l’autre côté une chaîne d’au moins trois carbones.</li>
+</ol>
+<h3>Isotopes : M+1, M+2</h3>
+<ol class="steps">
+<li><b>Les éléments sont des mélanges d’isotopes</b>Le chlore compte 75,8 % de ³⁵Cl et 24,2 % de ³⁷Cl, le brome 50,7 % de ⁷⁹Br et 49,3 % de ⁸¹Br. Dans un échantillon de chloroéthane, C₂H₅Cl, trois molécules sur quatre portent ³⁵Cl (M = 64) et une ³⁷Cl (66). Le spectromètre pèse chaque molécule : l’ion moléculaire donne deux pics, à deux unités l’un de l’autre.</li>
+<li><b>Chloroéthane : trois pour un</b>Chaque ion compté s’empile sur son m/z : trois sur 64, un sur 66. Le vrai spectre donne 100 : 32 (barres fines derrière). Un pic M+2 d’environ un tiers de M est la marque d’un atome de chlore ; deux chlores donnent M, M+2 et M+4 dans le rapport 100 : 64 : 10.</li>
+<li><b>Bromoéthane : un pour un</b>Deux ions avec ⁷⁹Br, deux avec ⁸¹Br : deux pics de même hauteur, à 108 et 110 (vrai spectre : 100 % et 98 %). Un pic M+2 aussi haut que M signale un atome de brome ; deux bromes donnent 1 : 2 : 1.</li>
+<li><b>M+1 compte les carbones ; la règle de l’azote</b>Le carbone contient 1,1 % de ¹³C : chaque carbone ajoute environ 1,1 % au pic M+1. Une molécule à 6 carbones, comme l’hexan-2-one, a un M+1 ≈ 6,6 % de M : on compte ainsi les carbones d’un composé inconnu. Le soufre donne un petit M+2 (environ 4,5 % par S). Règle de l’azote : une masse molaire impaire signale un nombre impair d’atomes d’azote (éthylamine, C₂H₅NH₂ : M = 45).</li>
+</ol>
+<h3>Haute résolution</h3>
+<ol class="steps">
+<li><b>Trois molécules de masse 28</b>CO, N₂ et C₂H₄ ont toutes la masse nominale 28 (C 12, H 1, N 14, O 16). Mais les atomes ne pèsent pas des nombres entiers, sauf ¹²C, qui définit l’unité u : ¹H 1,00783, ¹⁴N 14,00307, ¹⁶O 15,99491. CO pèse donc 27,9949 u, N₂ 28,0061 u, C₂H₄ 28,0313 u.</li>
+<li><b>Résolution unitaire : un seul pic</b>Ionisées, les trois molécules arrivent dans un analyseur à résolution unitaire, qui distingue m/z 28 de 29 mais pas mieux (la plupart des quadripôles et des pièges à ions) : elles tombent dans le même pic. Un pic à m/z 28 peut être CO, N₂ ou C₂H₄.</li>
+<li><b>Haute résolution : trois pics</b>Étalée cent fois plus, l’échelle les sépare. Pour distinguer CO de N₂, le pouvoir de résolution R = m/Δm doit atteindre 28/0,0112 = 2 500 ; un temps de vol à réflectron, un Orbitrap ou un FT-ICR atteignent 10 000 à 1 000 000. Les ions pèsent un électron (0,00055 u) de moins que les molécules : m/z 27,9944, 28,0056, 28,0308.</li>
+<li><b>La masse exacte donne la formule</b>Pour une petite molécule, la masse exacte mesurée à quelques ppm près ne laisse qu’une formule. Masse nominale 100 : C₆H₁₂O 100,0888 (hexan-2-one), C₅H₈O₂ 100,0524, C₅H₁₂N₂ 100,1000, C₇H₁₆ 100,1252. Avec le massif isotopique, c’est le premier pas pour identifier un composé inconnu.</li>
+</ol>
+<h2>En résumé</h2>
+<p>M⁺• → M ; pic de base → le fragment le plus stable ; écarts → les morceaux neutres perdus ; fragment de masse paire (sans N) → un réarrangement (McLafferty) ; M+2 → Cl (3 : 1), Br (1 : 1) ; M+1 → le nombre de carbones ; M impaire → un nombre impair de N ; masse exacte → la formule. Spectres : MassBank (Horai et al., J. Mass Spectrom. 2010, 45, 703), fiche MSBNK-Fac_Eng_Univ_Tokyo-JP006448 (CC BY-NC-SA) ; MSBNK-Empa_Air_Pollution-EAP__CHLOROETHANE et EAP__BROMOETHANE (Empa, CC BY).</p>
+<h2>Dans le même chapitre : Spectroscopie &amp; spectrométrie de masse</h2>
+<ul class="list">
+<li><a href="../ir/">Spectroscopie infrarouge : des liaisons qui vibrent</a></li>
+<li><a href="../nmrh/">La spectroscopie de RMN ¹H : les protons d’une molécule</a></li>
+<li><a href="../nmrc/">La spectroscopie de RMN ¹³C : le squelette carboné</a></li>
+<li><a href="../msvac/">Spectrométrie de masse : ioniser un gaz, par un électron ou par un gaz réactif</a></li>
+<li><a href="../msapi/">Spectrométrie de masse : faire des ions à pression atmosphérique</a></li>
+<li><a href="../msdes/">Spectrométrie de masse : des ions arrachés à un solide ou à un liquide</a></li>
+<li><a href="../msan/">Spectrométrie de masse : trier les ions selon m/z</a></li>
+</ul>
+</main>
+<footer>© 2026 Jean-Philippe Monserrat · animations sous licence CC BY-NC-ND 4.0 · <a href="/mentions-legales/">Mentions légales</a></footer>
+</body>
+</html>

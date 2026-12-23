@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(function(l,a){var K='feschlab3d-langue',d=document,n=navigator,h=location.hostname,c=null;try{c=localStorage.getItem(K)}catch(e){}d.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('[data-langue]');if(t)try{localStorage.setItem(K,t.getAttribute('data-langue'))}catch(x){}},true);if(h!=='feschlab3d.com'&&h!=='localhost'&&h!=='127.0.0.1')return;var u=new URL(a,location.href);if(c!=='fr'&&c!=='en'){if(n.webdriver||/bot|crawl|spider|slurp|preview|headless|lighthouse/i.test(n.userAgent||''))return;try{var r=new URL(d.referrer);if(r.origin===u.origin&&r.pathname===u.pathname)return}catch(x){}c=String(n.languages&&n.languages[0]||n.language||'').toLowerCase().indexOf('fr')?'en':'fr'}if(c!==l)location.replace(u.pathname+location.search+location.hash)})('fr','../../en/sne/');</script>
+<title>SN1, SN2, E1, E2 : laquelle l’emporte, et pourquoi — animation 3D | FeschLab3D</title>
+<meta name="description" content="Substitution ou élimination, en une étape ou en deux : le même halogénoalcane peut suivre quatre chemins. Celui qui l’emporte dépend du substrat, du réactif…">
+<meta name="author" content="Jean-Philippe Monserrat">
+<link rel="canonical" href="https://feschlab3d.com/animations/fr/sne/">
+<link rel="alternate" hreflang="fr" href="https://feschlab3d.com/animations/fr/sne/">
+<link rel="alternate" hreflang="en" href="https://feschlab3d.com/animations/en/sne/">
+<link rel="alternate" hreflang="x-default" href="https://feschlab3d.com/animations/fr/sne/">
+<link rel="license" href="https://creativecommons.org/licenses/by-nc-nd/4.0/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FeschLab3D">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="SN1, SN2, E1, E2 : laquelle l’emporte, et pourquoi — animation 3D | FeschLab3D">
+<meta property="og:description" content="Substitution ou élimination, en une étape ou en deux : le même halogénoalcane peut suivre quatre chemins. Celui qui l’emporte dépend du substrat, du réactif…">
+<meta property="og:url" content="https://feschlab3d.com/animations/fr/sne/">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "LearningResource",
+ "name": "SN1, SN2, E1, E2 : laquelle l’emporte, et pourquoi",
+ "description": "Substitution ou élimination, en une étape ou en deux : le même halogénoalcane peut suivre quatre chemins. Celui qui l’emporte dépend du substrat, du réactif…",
+ "url": "https://feschlab3d.com/animations/fr/sne/",
+ "inLanguage": "fr",
+ "learningResourceType": "Animation 3D",
+ "isAccessibleForFree": true,
+ "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "author": {
+  "@type": "Person",
+  "name": "Jean-Philippe Monserrat"
+ },
+ "isPartOf": {
+  "@type": "WebSite",
+  "name": "FeschLab3D",
+  "url": "https://feschlab3d.com/"
+ },
+ "about": "Halogénoalcanes : substitution & élimination",
+ "keywords": "substitution elimination SN1 SN2 E1 E2 competition nucleophile base bulky base Zaitsev Hofmann protic aprotic polar solvent DMSO temperature entropy leaving group substitution élimination compétition base encombrée Zaïtsev solvant protique aprotique polaire température groupe partant",
+ "educationalLevel": [
+  "Post-bac"
+ ]
+}
+</script>
+<style>
+@font-face{font-family:'Atkinson Hyperlegible';font-style:normal;font-display:swap;font-weight:400;src:url(../../fonts/atkinson-hyperlegible-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Atkinson Hyperlegible';font-style:normal;font-display:swap;font-weight:400;src:url(../../fonts/atkinson-hyperlegible-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Atkinson Hyperlegible';font-style:normal;font-display:swap;font-weight:700;src:url(../../fonts/atkinson-hyperlegible-latin-ext-700-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Atkinson Hyperlegible';font-style:normal;font-display:swap;font-weight:700;src:url(../../fonts/atkinson-hyperlegible-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{color-scheme:light dark;--bg:#fbfaf7;--fg:#1d1d1f;--mute:#5d5d66;--line:#e2dfd8;--accent:#0b6e4f;--btn:#0b6e4f;--btnfg:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#141417;--fg:#ececf0;--mute:#a4a4ad;--line:#2c2c33;--accent:#5fd3a6;--btn:#5fd3a6;--btnfg:#0d0d10}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 'Atkinson Hyperlegible',system-ui,-apple-system,'Segoe UI',sans-serif}
+main,header,footer{max-width:46rem;margin:0 auto;padding:0 1rem}
+header{display:flex;flex-wrap:wrap;gap:.4rem 1rem;justify-content:space-between;align-items:baseline;padding-top:1rem;font-size:.95rem}
+a{color:var(--accent)}header a{text-decoration:none}.brand{font-weight:700;color:var(--fg)}
+nav.crumbs{color:var(--mute);font-size:.9rem;margin:1.2rem 0 .3rem}
+h1{font-size:1.75rem;line-height:1.25;margin:.2rem 0 .8rem}h2{font-size:1.25rem;margin:2rem 0 .6rem}h3{font-size:1.05rem;margin:1.4rem 0 .4rem}
+.meta{color:var(--mute);font-size:.92rem;margin:.2rem 0 1rem}
+.open{display:inline-block;background:var(--btn);color:var(--btnfg);padding:.7rem 1.2rem;border-radius:.6rem;font-weight:700;text-decoration:none;margin:.4rem 0 .6rem}
+ol.steps{padding-left:1.4rem}ol.steps li{margin:.5rem 0}ol.steps b{display:block}
+ul.list{padding-left:1.2rem}ul.list li{margin:.25rem 0}
+footer{color:var(--mute);font-size:.88rem;border-top:1px solid var(--line);margin-top:2.5rem;padding:1rem;margin-bottom:1rem}
+</style>
+</head>
+<body>
+<header><a class="brand" href="/">FeschLab3D</a><span><a href="../../fr/">Toutes les animations</a> · <a href="../../en/sne/" hreflang="en" lang="en" data-langue="en">English version</a></span></header>
+<main>
+<nav class="crumbs">II · Réactivité › Halogénoalcanes : substitution &amp; élimination</nav>
+<h1>SN1, SN2, E1, E2 : laquelle l’emporte, et pourquoi</h1>
+<p class="meta">Niveau 3 · Parcours : Post-bac</p>
+<p>Substitution ou élimination, en une étape ou en deux : le même halogénoalcane peut suivre quatre chemins. Celui qui l’emporte dépend du substrat, du réactif (nucléophile ou base, petit ou encombré), du solvant, de la température et du groupe partant. Un facteur par sous-onglet, avec la 3D qui montre pourquoi.</p>
+<p><a class="open" href="../../?lang=fr#sne">Ouvrir l’animation 3D</a></p>
+<h2>Facteur</h2>
+<h3>Réactif</h3>
+<ol class="steps">
+<li><b>Un substrat, deux cibles</b>Le (S)-2-bromobutane, un bromoalcane secondaire. Le carbone lié au brome porte δ+ et ses voisins portent des hydrogènes (hydrogènes en β). Un réactif muni d’un doublet peut se lier à ce carbone, par l’arrière (un nucléophile : substitution), ou arracher un hydrogène en β (une base : élimination). C’est le réactif qui décide.</li>
+<li><b>1. Une base forte : l’ion éthanolate, E2</b>EtO⁻ (avec Na⁺) est une base forte : l’éthanol, son acide conjugué, a un pKa de 15,9. Sur un carbone secondaire, la face arrière est à moitié bouchée, alors qu’un hydrogène en β est à l’extérieur : la base l’arrache, la C=C se forme et Br⁻ part, en une étape. Mesuré : 82 % d’alcènes, 18 % d’étheroxyde (25 °C, EtO⁻ à 1 mol/L dans l’éthanol).</li>
+<li><b>2. Un bon nucléophile qui n’est pas une base : l’ion iodure, SN2</b>I⁻ (avec Na⁺, dans l’acétone) n’est pas du tout une base, HI étant un acide fort, mais il est gros et polarisable : un bon nucléophile. Il se lie au carbone par l’arrière pendant que Br⁻ part : le (S)-2-bromobutane donne le (R)-2-iodobutane, avec inversion. Na⁺ s’apparie avec le bromure (NaBr se dissout à peine dans l’acétone).</li>
+<li><b>Le réactif décide</b>Même substrat, deux réactifs, deux réactions : une base forte favorise l’élimination, un bon nucléophile peu basique favorise la substitution. Sur un carbone secondaire les deux sont possibles ; la grille résume les cas.</li>
+</ol>
+<h3>Base encombrée</h3>
+<ol class="steps">
+<li><b>Deux sortes d’hydrogènes en β</b>Le 2-bromo-2-méthylbutane est tertiaire : pas de SN2, une E2 avec une base forte. Ses hydrogènes en β sont de deux sortes : deux sur le CH₂, nichés entre les groupes méthyle, et six sur les deux CH₃, à l’extérieur. Arracher l’un ou l’autre donne deux alcènes différents.</li>
+<li><b>1. Une petite base : l’alcène le plus substitué</b>L’ion éthanolate est petit : il atteint un hydrogène du CH₂, en anti du brome, et l’alcène le plus substitué se forme, le 2-méthylbut-2-ène, le plus stable (Zaïtsev). Mesuré avec KOEt : 70 % de 2-méthylbut-2-ène, 30 % de 2-méthylbut-1-ène.</li>
+<li><b>2. Une base encombrée : l’alcène le moins substitué</b>L’ion tert-butanolate porte trois méthyles près de son oxygène. Près du CH₂ il est gêné par les groupes voisins (ils brillent) ; les hydrogènes des CH₃, à l’extérieur et trois fois plus nombreux, sont plus faciles à atteindre. L’alcène le moins substitué, le 2-méthylbut-1-ène, devient majoritaire : 72 % avec KOtBu.</li>
+<li><b>La taille de la base décide</b>Une petite base forte donne l’alcène le plus substitué (Zaïtsev) ; une base encombrée arrache l’hydrogène le plus accessible et donne l’alcène le moins substitué (Hofmann). Une base encombrée est aussi un mauvais nucléophile : elle élimine plutôt qu’elle ne substitue.</li>
+</ol>
+<h3>Solvant</h3>
+<ol class="steps">
+<li><b>1. Dans l’eau, l’anion est en cage</b>L’ion azoture N₃⁻ dans l’eau : chaque extrémité est tenue par des liaisons hydrogène de molécules d’eau (pointillés), et Na⁺ par les oxygènes d’autres molécules. Pour attaquer un carbone, l’anion doit d’abord sortir de sa cage : dans les solvants protiques (eau, alcools), la SN2 est lente.</li>
+<li><b>2. Dans le DMSO, l’anion est nu : une SN2 rapide</b>Le DMSO n’a pas de O–H : il entoure Na⁺ de ses oxygènes mais laisse l’anion libre. L’ion azoture nu attaque le 1-bromobutane par l’arrière et Br⁻ part, pour s’apparier avec Na⁺. Vitesses relatives : 1 dans le méthanol, 7 dans l’eau, 1 300 dans le DMSO, 2 800 dans le DMF, 5 000 dans l’acétonitrile. Les solvants aprotiques polaires favorisent la SN2.</li>
+<li><b>3. SN1 et E1 demandent un solvant protique</b>Le 2-chloro-2-méthylpropane s’ionise : des molécules d’eau retiennent le Cl⁻ qui part par des liaisons hydrogène et tournent un oxygène vers le carbocation et son orbitale vide. Les ions sont stabilisés à mesure qu’ils se forment : cette étape lente est 100 000 fois plus rapide dans l’eau que dans l’éthanol. Les solvants protiques favorisent SN1 et E1.</li>
+</ol>
+<h3>Température</h3>
+<ol class="steps">
+<li><b>Une rencontre, deux issues</b>La même rencontre, deux fois : le (S)-2-bromobutane et l’ion éthanolate dans l’éthanol. À gauche l’ion attaque le carbone (SN2 : un étheroxyde) ; à droite il arrache un hydrogène en β (E2 : but-2-ène). Les deux se produisent dans le même ballon ; la température fixe leurs proportions.</li>
+<li><b>1. Deux particules en donnent deux, ou trois</b>SN2 : EtO⁻ + RBr → ROEt + Br⁻, deux particules en donnent deux. E2 : EtO⁻ + RBr → alcène + EtOH + Br⁻, deux particules en donnent trois : plus de désordre (entropie). Son état de transition, déjà en route vers trois particules, est lui aussi plus désordonné ; mais elle rompt une liaison de plus, une C–H.</li>
+<li><b>2. La chaleur favorise l’élimination</b>Mesuré : 82 % d’alcène à 25 °C, 91,4 % à 80 °C : l’écart entre les deux barrières passe de 3,8 à 6,9 kJ/mol. D’après ces deux points (un ordre de grandeur) : la barrière de l’E2 est plus haute d’environ 13 kJ/mol en enthalpie, mais son entropie d’activation est plus grande d’environ 60 J/(mol·K). Dans ΔG‡ = ΔH‡ − TΔS‡, le terme −TΔS‡ grandit avec T : chauffer pousse vers E2 (et E1).</li>
+</ol>
+<h3>Groupe partant</h3>
+<ol class="steps">
+<li><b>1. De F à I</b>Le groupe partant s’en va avec le doublet de la liaison C–X : mieux il porte une charge négative, mieux il part. Cl⁻, Br⁻ et I⁻ sont les bases d’acides forts, des bases très faibles ; F⁻ est la base d’un acide faible (HF, pKa 3,2). Vitesses relatives de SN2 : F 1, Cl 200, Br 10 000, I 30 000.</li>
+<li><b>2. Un OH doit être protoné pour partir</b>HO⁻ est une base forte : un alcool ne le perd pas. En milieu acide, H₃O⁺ (ici avec HSO₄⁻) cède un proton au OH, qui devient –OH₂⁺ : le groupe partant est maintenant une molécule d’eau, une base très faible. Le 2-méthylpropan-2-ol la perd et un carbocation se forme, qui fait ensuite une SN1 ou une E1.</li>
+<li><b>Le groupe partant, en bref</b>Un bon groupe partant est une base faible : I⁻ &gt; Br⁻ &gt; Cl⁻ ≫ F⁻. HO⁻, RO⁻ et H₂N⁻ ne partent pas ; un OH part sous forme d’eau une fois protoné (déshydratation des alcools, les onglets E1).</li>
+</ol>
+<h2>En résumé</h2>
+<p>Base forte → élimination (E2) ; bon nucléophile peu basique → SN2 ; base encombrée → E2 et l’alcène le moins substitué ; solvant protique → SN1 / E1, solvant aprotique polaire → SN2 ; chaleur → davantage d’élimination ; un bon groupe partant est une base faible (I⁻ &gt; Br⁻ &gt; Cl⁻ ≫ F⁻ ; OH seulement une fois protoné).</p>
+<h2>Dans le même chapitre : Halogénoalcanes : substitution &amp; élimination</h2>
+<ul class="list">
+<li><a href="../sn2g/">Sₙ2 : substitution nucléophile bimoléculaire</a></li>
+<li><a href="../sn2/">Substitution nucléophile — réaction Sₙ2</a></li>
+<li><a href="../sn1g/">Sₙ1 : substitution nucléophile unimoléculaire</a></li>
+<li><a href="../sn1/">Substitution nucléophile — réaction Sₙ1</a></li>
+<li><a href="../e2g/">E2 : élimination bimoléculaire</a></li>
+<li><a href="../e2r/">E2 sur un cyclohexane : la contrainte antipériplanaire</a></li>
+<li><a href="../e2tbu/">E2 sur le 1-bromo-4-tert-butylcyclohexane : un cycle bloqué par le groupe tert-butyle</a></li>
+<li><a href="../e1g/">E1 : élimination unimoléculaire</a></li>
+<li><a href="../e1s/">E1 sur un substrat chiral : quel alcène ?</a></li>
+<li><a href="../e1ol/">Déshydratation du butan-2-ol (E1) : quel alcène est majoritaire ?</a></li>
+<li><a href="../hinder/">Encombrement stérique : SN2, E2, SN1 ou rien</a></li>
+</ul>
+</main>
+<footer>© 2026 Jean-Philippe Monserrat · animations sous licence CC BY-NC-ND 4.0 · <a href="/mentions-legales/">Mentions légales</a></footer>
+</body>
+</html>

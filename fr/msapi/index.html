@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(function(l,a){var K='feschlab3d-langue',d=document,n=navigator,h=location.hostname,c=null;try{c=localStorage.getItem(K)}catch(e){}d.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('[data-langue]');if(t)try{localStorage.setItem(K,t.getAttribute('data-langue'))}catch(x){}},true);if(h!=='feschlab3d.com'&&h!=='localhost'&&h!=='127.0.0.1')return;var u=new URL(a,location.href);if(c!=='fr'&&c!=='en'){if(n.webdriver||/bot|crawl|spider|slurp|preview|headless|lighthouse/i.test(n.userAgent||''))return;try{var r=new URL(d.referrer);if(r.origin===u.origin&&r.pathname===u.pathname)return}catch(x){}c=String(n.languages&&n.languages[0]||n.language||'').toLowerCase().indexOf('fr')?'en':'fr'}if(c!==l)location.replace(u.pathname+location.search+location.hash)})('fr','../../en/msapi/');</script>
+<title>Spectrométrie de masse : faire des ions à pression atmosphérique — animation 3D | FeschLab3D</title>
+<meta name="description" content="Les molécules grosses, polaires ou fragiles ne se vaporisent pas entières : on fait les ions à pression atmosphérique, à la sortie d’un chromatographe en…">
+<meta name="author" content="Jean-Philippe Monserrat">
+<link rel="canonical" href="https://feschlab3d.com/animations/fr/msapi/">
+<link rel="alternate" hreflang="fr" href="https://feschlab3d.com/animations/fr/msapi/">
+<link rel="alternate" hreflang="en" href="https://feschlab3d.com/animations/en/msapi/">
+<link rel="alternate" hreflang="x-default" href="https://feschlab3d.com/animations/fr/msapi/">
+<link rel="license" href="https://creativecommons.org/licenses/by-nc-nd/4.0/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FeschLab3D">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Spectrométrie de masse : faire des ions à pression atmosphérique — animation 3D | FeschLab3D">
+<meta property="og:description" content="Les molécules grosses, polaires ou fragiles ne se vaporisent pas entières : on fait les ions à pression atmosphérique, à la sortie d’un chromatographe en…">
+<meta property="og:url" content="https://feschlab3d.com/animations/fr/msapi/">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "LearningResource",
+ "name": "Spectrométrie de masse : faire des ions à pression atmosphérique",
+ "description": "Les molécules grosses, polaires ou fragiles ne se vaporisent pas entières : on fait les ions à pression atmosphérique, à la sortie d’un chromatographe en…",
+ "url": "https://feschlab3d.com/animations/fr/msapi/",
+ "inLanguage": "fr",
+ "learningResourceType": "Animation 3D",
+ "isAccessibleForFree": true,
+ "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "author": {
+  "@type": "Person",
+  "name": "Jean-Philippe Monserrat"
+ },
+ "isPartOf": {
+  "@type": "WebSite",
+  "name": "FeschLab3D",
+  "url": "https://feschlab3d.com/"
+ },
+ "about": "Spectroscopie & spectrométrie de masse",
+ "keywords": "electrospray ESI Taylor cone droplet Rayleigh limit Coulomb fission multiply charged ions protein bradykinin APCI corona discharge H3O+ testosterone APPI photoionisation krypton lamp dopant toluene anthracene LC-MS électronébulisation gouttelette cône de Taylor fission coulombienne ions multichargés décharge couronne photoionisation lampe à krypton dopant"
+}
+</script>
+<style>
+@font-face{font-family:'Atkinson Hyperlegible';font-style:normal;font-display:swap;font-weight:400;src:url(../../fonts/atkinson-hyperlegible-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Atkinson Hyperlegible';font-style:normal;font-display:swap;font-weight:400;src:url(../../fonts/atkinson-hyperlegible-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Atkinson Hyperlegible';font-style:normal;font-display:swap;font-weight:700;src:url(../../fonts/atkinson-hyperlegible-latin-ext-700-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Atkinson Hyperlegible';font-style:normal;font-display:swap;font-weight:700;src:url(../../fonts/atkinson-hyperlegible-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{color-scheme:light dark;--bg:#fbfaf7;--fg:#1d1d1f;--mute:#5d5d66;--line:#e2dfd8;--accent:#0b6e4f;--btn:#0b6e4f;--btnfg:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#141417;--fg:#ececf0;--mute:#a4a4ad;--line:#2c2c33;--accent:#5fd3a6;--btn:#5fd3a6;--btnfg:#0d0d10}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 'Atkinson Hyperlegible',system-ui,-apple-system,'Segoe UI',sans-serif}
+main,header,footer{max-width:46rem;margin:0 auto;padding:0 1rem}
+header{display:flex;flex-wrap:wrap;gap:.4rem 1rem;justify-content:space-between;align-items:baseline;padding-top:1rem;font-size:.95rem}
+a{color:var(--accent)}header a{text-decoration:none}.brand{font-weight:700;color:var(--fg)}
+nav.crumbs{color:var(--mute);font-size:.9rem;margin:1.2rem 0 .3rem}
+h1{font-size:1.75rem;line-height:1.25;margin:.2rem 0 .8rem}h2{font-size:1.25rem;margin:2rem 0 .6rem}h3{font-size:1.05rem;margin:1.4rem 0 .4rem}
+.meta{color:var(--mute);font-size:.92rem;margin:.2rem 0 1rem}
+.open{display:inline-block;background:var(--btn);color:var(--btnfg);padding:.7rem 1.2rem;border-radius:.6rem;font-weight:700;text-decoration:none;margin:.4rem 0 .6rem}
+ol.steps{padding-left:1.4rem}ol.steps li{margin:.5rem 0}ol.steps b{display:block}
+ul.list{padding-left:1.2rem}ul.list li{margin:.25rem 0}
+footer{color:var(--mute);font-size:.88rem;border-top:1px solid var(--line);margin-top:2.5rem;padding:1rem;margin-bottom:1rem}
+</style>
+</head>
+<body>
+<header><a class="brand" href="/">FeschLab3D</a><span><a href="../../fr/">Toutes les animations</a> · <a href="../../en/msapi/" hreflang="en" lang="en" data-langue="en">English version</a></span></header>
+<main>
+<nav class="crumbs">I · Structure et représentation › Spectroscopie &amp; spectrométrie de masse</nav>
+<h1>Spectrométrie de masse : faire des ions à pression atmosphérique</h1>
+<p class="meta">Niveau 3</p>
+<p>Les molécules grosses, polaires ou fragiles ne se vaporisent pas entières : on fait les ions à pression atmosphérique, à la sortie d’un chromatographe en phase liquide, puis on les fait entrer dans le vide de l’analyseur. L’électrospray sèche des gouttelettes chargées jusqu’aux ions nus ; l’APCI et l’APPI vaporisent le liquide et ionisent la vapeur, par une décharge couronne ou par la lumière ultraviolette.</p>
+<p><a class="open" href="../../?lang=fr#msapi">Ouvrir l’animation 3D</a></p>
+<h2>Source</h2>
+<h3>Électrospray (ESI)</h3>
+<ol class="steps">
+<li><b>Électrospray : un nuage de gouttelettes chargées</b>La solution — eau et méthanol avec un peu d’acide méthanoïque — sort d’un capillaire métallique porté à quelques kilovolts. Le liquide s’étire en un cône (le cône de Taylor) dont la pointe se brise en gouttelettes portant un excès d’ions H⁺. Ici, la fin de l’histoire : la dernière nanogouttelette autour d’une molécule de bradykinine, un peptide de neuf acides aminés (M = 1059,6), et deux H₃O⁺ à sa surface.</li>
+<li><b>1. Le solvant s’évapore</b>Un courant d’azote chaud sèche les gouttelettes : les molécules d’eau partent de la surface, la goutte rétrécit, mais sa charge reste. Les charges, qui se repoussent, sont serrées dans une goutte de plus en plus petite.</li>
+<li><b>2. Une fission coulombienne</b>Quand la répulsion des charges l’emporte sur la tension superficielle (la limite de Rayleigh), la goutte éjecte une gouttelette minuscule qui emporte environ 2 % de sa masse mais quelque 15 % de sa charge. Les gouttes répètent ce cycle encore et encore, jusqu’à quelques nanomètres.</li>
+<li><b>3. Un ion nu : [M+2H]²⁺</b>Les dernières molécules d’eau partent ; le dernier H₃O⁺ s’en va avec quelques-unes. Le peptide reste dans le gaz avec les protons de ses deux arginines, les résidus les plus basiques : l’ion [M+2H]²⁺. Sa masse vaut M + 2 = 1061,6, sa charge z = 2 : m/z = 530,8.</li>
+<li><b>Plusieurs charges : m/z = (M + z) / z</b>L’électrospray donne des ions portant plusieurs protons : la bradykinine montre des ions 1+, 2+ et 3+ ; une protéine de 17 000 Da, une série de pics de 10+ à 25+, tous entre m/z 650 et 1 700, à la portée de n’importe quel analyseur. Deux pics voisins donnent z, puis M. Douce — les molécules arrivent entières, même des complexes de protéines —, l’ESI est couplée à la chromatographie en phase liquide (LC-MS). J. B. Fenn, prix Nobel 2002.</li>
+</ol>
+<h3>APCI (décharge couronne)</h3>
+<ol class="steps">
+<li><b>APCI : d’abord vaporisé, puis ionisé</b>En ionisation chimique à pression atmosphérique (APCI), le liquide qui sort du chromatographe est pulvérisé dans un tube chauffé à 350–500 °C : solvant et analyte sont vaporisés, encore neutres. Une aiguille portée à quelques kilovolts entretient une décharge couronne dans l’air. L’analyte ici : la testostérone (M = 288).</li>
+<li><b>1. La décharge ionise l’air : N₂⁺•</b>Près de l’aiguille, les électrons sont assez rapides pour ioniser le diazote, la molécule la plus abondante : N₂ + e⁻ → N₂⁺• + 2 e⁻. À pression atmosphérique, chaque ion rencontre des milliards de molécules par seconde : N₂⁺• s’associe vite à un autre N₂ (N₄⁺•) et transmet sa charge.</li>
+<li><b>2. Du diazote à l’eau : H₃O⁺</b>L’eau cède un électron plus facilement que le diazote (12,6 contre 15,6 eV) : la charge passe sur elle, N₂⁺• + H₂O → N₂ + H₂O⁺•. Le cation radical donne un proton à une autre molécule d’eau : H₂O⁺• + H₂O → H₃O⁺ + HO•. H₃O⁺, entouré de quelques molécules d’eau, est l’ion réactif de l’APCI.</li>
+<li><b>3. Le proton passe à l’analyte : [M+H]⁺</b>Comme en ionisation chimique, le proton va à la molécule la plus basique : H₃O⁺ rencontre la testostérone et protone l’oxygène de son C=O, plus basique que l’eau. L’ion [M+H]⁺, m/z 289,2, donne la masse molaire ; il ne porte qu’une charge.</li>
+<li><b>APCI ou ESI ?</b>L’APCI demande des molécules qui se vaporisent sans se casser — stables à la chaleur, peu ou moyennement polaires, au-dessous d’environ 1 500 Da : stéroïdes, pesticides, beaucoup de médicaments ; pour elles, elle fait souvent mieux que l’ESI. L’ESI convient aux molécules polaires et chargées, et aux grosses (peptides, protéines). Les deux sources se branchent à la sortie d’une HPLC.</li>
+</ol>
+<h3>APPI (photoionisation)</h3>
+<ol class="steps">
+<li><b>APPI : la lumière au lieu d’une décharge</b>La photoionisation à pression atmosphérique (APPI) vaporise le liquide comme l’APCI, mais l’ionise par la lumière : une lampe à krypton envoie des photons ultraviolets de 10,0 et 10,6 eV dans la vapeur, ici de l’eau, du méthanol, du diazote et une molécule d’anthracène, un hydrocarbure aromatique sans aucun groupe polaire.</li>
+<li><b>1. Les photons n’ionisent pas le solvant</b>Un photon ne peut ioniser qu’une molécule dont l’énergie d’ionisation est inférieure à sa propre énergie. L’eau (12,6 eV), le méthanol (10,8 eV), le diazote (15,6 eV) et le dioxygène (12,1 eV) demandent tous plus de 10,6 eV : ils peuvent absorber un peu de cette lumière, mais pas un seul ion ne se forme. L’énorme excès de solvant reste neutre.</li>
+<li><b>2. …mais elle ionise l’analyte : M⁺•</b>L’anthracène ne demande que 7,4 eV : un photon arrache un de ses électrons π, M + hν → M⁺• + e⁻. Le cation radical, m/z 178, répartit sa charge et son électron célibataire sur tout le système aromatique (dessinés sur les deux carbones centraux, là où ils sont les plus grands : le point sur l’un, la charge sur l’autre).</li>
+<li><b>3. Avec un dopant : l’échange de charge</b>Pour faire plus d’ions, on ajoute en grande quantité un dopant, ici le toluène (8,8 eV) : la lumière l’ionise, puis toluène⁺• prend un électron à toute molécule qui le cède plus facilement que le toluène — l’anthracène, 7,4 eV : toluène⁺• + M → toluène + M⁺•. Avec le méthanol ou l’acétonitrile, dont les agrégats prennent un proton au toluène⁺•, ou avec l’acétone comme dopant, ce sont des protons qui passent : [M+H]⁺ ; dans l’eau, l’échange de charge domine (T. J. Kauppila et al., 2002).</li>
+<li><b>Pour les molécules sans groupe polaire</b>L’APPI ionise les hydrocarbures aromatiques polycycliques et d’autres molécules apolaires que l’ESI et l’APCI ionisent mal, et elle n’ionise presque pas le solvant : peu de bruit de fond. Son M⁺• a le m/z de la molécule elle-même, 178 pour l’anthracène.</li>
+</ol>
+<h2>En résumé</h2>
+<p>ESI : molécules polaires, peptides, protéines, plusieurs charges ([M+zH]ᶻ⁺). APCI : polarité moyenne, stables à la chaleur, [M+H]⁺. APPI : apolaires, aromatiques, M⁺• ou [M+H]⁺. Toutes trois sont douces : peu de fragments, la masse molaire. Masses calculées d’après les formules ; énergies d’ionisation : NIST.</p>
+<h2>Dans le même chapitre : Spectroscopie &amp; spectrométrie de masse</h2>
+<ul class="list">
+<li><a href="../ir/">Spectroscopie infrarouge : des liaisons qui vibrent</a></li>
+<li><a href="../nmrh/">La spectroscopie de RMN ¹H : les protons d’une molécule</a></li>
+<li><a href="../nmrc/">La spectroscopie de RMN ¹³C : le squelette carboné</a></li>
+<li><a href="../msvac/">Spectrométrie de masse : ioniser un gaz, par un électron ou par un gaz réactif</a></li>
+<li><a href="../msdes/">Spectrométrie de masse : des ions arrachés à un solide ou à un liquide</a></li>
+<li><a href="../msan/">Spectrométrie de masse : trier les ions selon m/z</a></li>
+<li><a href="../msread/">Spectrométrie de masse : lire un spectre</a></li>
+</ul>
+</main>
+<footer>© 2026 Jean-Philippe Monserrat · animations sous licence CC BY-NC-ND 4.0 · <a href="/mentions-legales/">Mentions légales</a></footer>
+</body>
+</html>
